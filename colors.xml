@@ -1,0 +1,9 @@
+<resources>
+    <color name="green_dark">#073B22</color>
+    <color name="green">#087A35</color>
+    <color name="green_light">#E8F5EC</color>
+    <color name="gold">#F6C928</color>
+    <color name="cream">#FFFDF5</color>
+    <color name="ink">#173323</color>
+    <color name="white">#FFFFFF</color>
+</resources>
